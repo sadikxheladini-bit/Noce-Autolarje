@@ -99,6 +99,14 @@ body {
     text-align: center;
 }
 
+.section-subtitle {
+    margin: 0 auto 1rem;
+    font-size: 2rem;
+    text-transform: uppercase;
+    text-align: center;
+    color: #ffd54a;
+}
+
 .image-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
