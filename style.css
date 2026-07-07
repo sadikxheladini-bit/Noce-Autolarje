@@ -1,0 +1,242 @@
+﻿:root {
+    --primary-color: #0d1b2a;
+    --accent-color: #f4b400;
+    --text-color: #212529;
+    --light-bg: #f7f7f7;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #ffd54a;
+    background: #0b1f3a;
+}
+
+.page-explore {
+    background: #0b1f3a;
+}
+
+.site-header {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 22px 24px;
+    background: linear-gradient(135deg, var(--primary-color), #1b3b5d);
+    color: white;
+    min-height: 84px;
+}
+
+.logo-slot {
+    position: absolute;
+    left: 24px;
+    top: 12px;
+    z-index: 2;
+}
+
+.bmw-logo {
+    width: 52px;
+    height: 52px;
+    display: block;
+}
+
+.site-title {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    text-align: center;
+    color: #ffd54a;
+}
+
+.hero {
+    text-align: center;
+    padding: 4rem 1.5rem;
+    background: #0b1f3a;
+}
+
+.hero h2 {
+    margin-bottom: 0.5rem;
+    font-size: 2rem;
+}
+
+.hero p {
+    margin: 0 auto 1.25rem;
+    max-width: 600px;
+    font-size: 1.05rem;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.8rem 1.2rem;
+    border-radius: 999px;
+    background: var(--accent-color);
+    color: #111;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.experience {
+    padding: 2rem 1.5rem;
+    text-align: center;
+    background: #0b1f3a;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.section-title {
+    margin: 0 0 1.25rem;
+    font-size: 1.8rem;
+    text-transform: lowercase;
+    text-align: center;
+}
+
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    align-items: stretch;
+}
+
+.image-grid img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+}
+
+.explore-section {
+    padding: 2.5rem 1.5rem;
+    background: #0b1f3a;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    align-items: start;
+}
+
+.product-card {
+    background: #ffffff;
+    padding: 1rem;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(13,27,42,0.06);
+    text-align: center;
+}
+
+.product-image {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 0.75rem;
+}
+
+.product-title {
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 0.25rem;
+}
+
+.product-text {
+    font-size: 0.95rem;
+    color: #555555;
+    margin-bottom: 0.5rem;
+}
+
+.product-price {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--accent-color);
+    margin-bottom: 0.5rem;
+}
+
+.buy-btn {
+    display: inline-block;
+    padding: 0.6rem 1rem;
+    border-radius: 999px;
+    background: var(--accent-color);
+    color: #111;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.back-btn {
+    display: inline-block;
+    margin-bottom: 1.25rem;
+    padding: 0.75rem 1.2rem;
+    border-radius: 999px;
+    background: var(--accent-color);
+    color: #111;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.about-us {
+    padding: 2rem 1.5rem 3rem;
+    background: #0b1f3a;
+    text-align: center;
+}
+
+.about-us h2 {
+    margin-bottom: 0.5rem;
+    font-size: 1.8rem;
+}
+
+.about-us p {
+    max-width: 700px;
+    margin: 0 auto 1.25rem;
+    line-height: 1.6;
+}
+
+.about-us img {
+    width: 100%;
+    max-width: 900px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 14px;
+    display: block;
+    margin: 0 auto;
+}
+
+.site-footer {
+    text-align: center;
+    padding: 1.25rem 1rem;
+    color: #ffd54a;
+    font-size: 1.05rem;
+    background: rgba(0,0,0,0.08);
+    border-top: 1px solid rgba(255,255,255,0.06);
+}
+
+@media (max-width: 768px) {
+    .site-title {
+        font-size: 1.2rem;
+    }
+
+    .logo-slot {
+        left: 12px;
+    }
+
+    .bmw-logo {
+        width: 40px;
+        height: 40px;
+    }
+
+    .image-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+}

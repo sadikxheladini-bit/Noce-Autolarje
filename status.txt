@@ -1,0 +1,16 @@
+I have created the basic files for the NOCE Autorepair website in the directory `C:\Users\DS\Desktop\Noce-Autolarje`:
+
+1. **index.html** - Main HTML page with links to CSS and JS files
+2. **style.css** - CSS file for visual styling (currently with base styles)
+3. **script.js** - Empty JavaScript file for interactive features
+
+As requested, I have not added any content yet. The files are ready for us to build the website one part at a time, starting with the top section.
+
+To proceed, please describe what you would like to include in the first part (the top section) of the NOCE Autorepair website. For example:
+- Company name and logo
+- Navigation menu
+- Hero section with a tagline and call-to-action
+- Background image or color
+- Any specific elements you have in mind
+
+Once you provide the details for the first section, I will add the HTML content to index.html and the corresponding CSS to style.css.
